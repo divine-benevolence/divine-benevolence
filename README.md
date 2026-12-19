@@ -96,6 +96,8 @@ Some of my work knowledge is available at **[divine-benevolence.github.io](https
 
 - ⊗ **[Einsum, Visualized](https://divine-benevolence.github.io/blog/einsum-visualized/)** — one string for a dot product, a 1×1 convolution or a whole attention layer: einsum in 3D, from Einstein’s 1916 shorthand to the GEMM it becomes under the hood
 - ∑ **[Equations That Changed the World](https://divine-benevolence.github.io/blog/equations-that-changed-the-world/)** — seventeen lines of maths, from Pythagoras to chaos theory: what each one says, and what it set in motion
+- 💥 **[The Road to Doomsday](https://divine-benevolence.github.io/blog/road-to-doomsday/)** — every Marvel film from Iron Man to Avengers: Doomsday, in order, retold as one long comic book
+- ⚡ **[Harry Potter, Year by Year](https://divine-benevolence.github.io/blog/harry-potter-year-by-year/)** — all eight films as front pages of the Daily Prophet, before HBO starts again on Christmas Day
 
 ## Tools & Experiments
 
