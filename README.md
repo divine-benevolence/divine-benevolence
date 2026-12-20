@@ -4,7 +4,7 @@ AI Research Scientist · Model Optimization & Inference Engineering · Singapore
 
 <sub>Karamjot Singh · GitHub: **divine-benevolence** (previously karam-nus)</sub>
 
-Some of my work knowledge is available at **[divine-benevolence.github.io](https://divine-benevolence.github.io/)** — 20 chaptered guides and 581 chapters on the models, hardware and engineering behind modern AI, plus the apps and tools that go with them.
+Some of my work knowledge is available at **[divine-benevolence.github.io](https://divine-benevolence.github.io/)** — 23 chaptered guides and more than 700 chapters on the models, hardware and engineering behind modern AI, plus the apps and tools that go with them.
 
 ![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-111111?style=flat-square&logo=pytorch&logoColor=white)
@@ -33,8 +33,9 @@ Some of my work knowledge is available at **[divine-benevolence.github.io](https
 
 ## Start Here
 
-- 🗺️ **[Pathways](https://divine-benevolence.github.io/#pathways)** — new: eight learning routes through every guide, seen from above as a star, tilted into 3D, or ridden as a metro map. Pick a goal, follow the line
-- 🏋️ **[Training](https://divine-benevolence.github.io/training/)** (40 chapters) — one GPU to ten thousand: the loop, every parallelism, LLM post-training, QAT, QAD and FP4
+- 🗺️ **[Pathways](https://divine-benevolence.github.io/#pathways)** — new: nine learning routes through every guide, seen from above as a star, tilted into 3D, or ridden as a metro map. Pick a goal, follow the line
+- 🕹️ **[Reinforcement Learning](https://divine-benevolence.github.io/reinforcement-learning/)** (49 chapters) — RL from zero for people who train models: a scroll-through big picture, a 21-step pathway, PPO, robots, RLHF, DPO, GRPO and RL for vision
+- 🏋️ **[Training](https://divine-benevolence.github.io/training/)** (40) — one GPU to ten thousand: the loop, every parallelism, LLM post-training, QAT, QAD and FP4
 - 🧠 **[Language Modelling](https://divine-benevolence.github.io/language-modelling/)** (43) — transformers end to end: attention, training, quantization, serving
 - 🔢 **[Quantization](https://divine-benevolence.github.io/quantization/)** (56) — the affine map to the accelerator: PTQ, QAT, GPTQ, AWQ, FP4, GGUF and kernels
 - 🪶 **[Model Optimization](https://divine-benevolence.github.io/model-optimization/)** (26) — ninety-nine ways to make a network smaller, faster and cheaper
@@ -48,6 +49,7 @@ Some of my work knowledge is available at **[divine-benevolence.github.io](https
 ### Models & Learning
 - 🧠 **[Language Modelling](https://divine-benevolence.github.io/language-modelling/)** — transformers end to end, from tokens to serving
 - 🏋️ **[Training](https://divine-benevolence.github.io/training/)** — how networks are trained, from a CNN on one GPU to LLMs on thousands, QAT and QAD
+- 🕹️ **[Reinforcement Learning](https://divine-benevolence.github.io/reinforcement-learning/)** — learning from rewards, from a gridworld to robots and LLM post-training, plus the RL that works with CNNs
 - 🦙 **[Models](https://divine-benevolence.github.io/models/)** — architecture deep-dives across generations: Qwen, Llama, Gemma, ViT and more
 - 🔥 **[PyTorch Essentials](https://divine-benevolence.github.io/pytorch-essentials/)** — tensors to multi-GPU; code-first, minimal prose
 - 📈 **[Machine Learning](https://divine-benevolence.github.io/machine-learning/)** — statistical learning, ISLP-style: regression to trees, SVMs and deep nets
