@@ -54,7 +54,7 @@ Some of my work knowledge is available at **[divine-benevolence.github.io](https
 - 🔥 **[PyTorch Essentials](https://divine-benevolence.github.io/pytorch-essentials/)** — tensors to multi-GPU; code-first, minimal prose
 - 📈 **[Machine Learning](https://divine-benevolence.github.io/machine-learning/)** — statistical learning, ISLP-style: regression to trees, SVMs and deep nets
 - 📐 **[Mathematics](https://divine-benevolence.github.io/math/)** — Kreyszig in one-page chapters, plus the math behind modern AI
-- 🧪 **[Evals](https://divine-benevolence.github.io/evals/)** — the math, datasets and caveats behind the major LLM/VLM benchmarks
+- 🧪 **[Evals](https://divine-benevolence.github.io/evals/)** (65) — 61 evals for LLMs, agents and swarms, each with how it is run and scored and who leads it now, plus a periodic table
 - 📏 **[Metrics](https://divine-benevolence.github.io/metrics/)** — 58 metrics: pick the right one, know where it breaks
 
 ### Optimization & Inference
