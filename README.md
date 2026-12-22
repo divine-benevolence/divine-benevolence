@@ -90,6 +90,7 @@ Some of my work knowledge is available at **[divine-benevolence.github.io](https
 
 ## Apps
 
+- 🌅 **[Daybreak](https://github.com/divine-benevolence/daybreak)** — new: your Claude usage in the Mac menu bar, and a ping the moment the limit resets. Free and open source
 - 🕰️ **[AI Timeline](https://divine-benevolence.github.io/timeline/)** — every thread that led here: 370 moments across nine dimensions, from Bayes to agent swarms, in five ways to read ([source](https://github.com/divine-benevolence/timeline))
 - 💪 **[Mojo](https://divine-benevolence.github.io/fitness/)** — follow-along 10 and 20 minute workouts led by a live 3D coach, plus vegetarian nutrition, breathing and sleep ([source](https://github.com/divine-benevolence/fitness))
 - 📉 **Stock Notes** — a local, personal stock tracker: your watchlist, your notes, your layout (coming soon)
