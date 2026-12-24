@@ -42,7 +42,7 @@ Some of my work knowledge is available at **[divine-benevolence.github.io](https
 - 🎯 **[Object Detection](https://divine-benevolence.github.io/object-detection/)** (62) — IoU to YOLO26: assignment, losses, DETRs, open-vocabulary, edge deployment
 - 🧵 **[Vectorization](https://divine-benevolence.github.io/vectorization/)** (32) — one lane to ten thousand: SIMD, batching, vmap, GPUs and matrix engines
 - 💎 **[Chips](https://divine-benevolence.github.io/chips/)** (46) — from sand to supercomputers: the silicon behind every optimization decision
-- ⚙️ **[Hardware Engineering](https://divine-benevolence.github.io/hardware/)** (42) — chip design for ML engineers, from a single switch: an 18-step pathway, then RTL, SRAM, bit-exactness and CoWoS
+- ⚙️ **[Hardware Engineering](https://divine-benevolence.github.io/hardware/)** (48) — chip design for ML engineers, from a single switch: an 18-step pathway, then RTL, SRAM, bit-exactness and CoWoS
 
 ## The Knowledge Base
 
