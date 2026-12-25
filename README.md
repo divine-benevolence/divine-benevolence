@@ -33,21 +33,21 @@ Some of my work knowledge is available at **[divine-benevolence.github.io](https
 
 ## Start Here
 
-- 📷 **[Computational Photography](https://divine-benevolence.github.io/computational-photography/)** (20) — new: how a phone makes a photo from a handful of photons. One rendered still life, so every algorithm gets a true score
-- 📦 **[Hugging Face](https://divine-benevolence.github.io/huggingface/)** (20) — new: open a model of one megabyte, then teach, shrink and serve it. Every example was run
-- 🛡️ **[Security](https://divine-benevolence.github.io/security/)** (22) — new: cybersecurity from the ground up for people who build with models, from passkeys to prompt injection
-- 🛗 **[Export](https://divine-benevolence.github.io/export/)** (20) — new: from Python down to machine code, through torch.export, MLIR, ONNX, TensorRT, ExecuTorch, Core AI and LiteRT
-- 🧶 **[JAX Essentials](https://divine-benevolence.github.io/jax-essentials/)** (20) — new: arrays, tracing, jit, grad and vmap, then XLA, sharding and Pallas
 - 🗺️ **[Pathways](https://divine-benevolence.github.io/#pathways)** — new: nine learning routes through every guide, seen from above as a star, tilted into 3D, or ridden as a metro map. Pick a goal, follow the line
-- 🕹️ **[Reinforcement Learning](https://divine-benevolence.github.io/reinforcement-learning/)** (49 chapters) — RL from zero for people who train models: a scroll-through big picture, a 21-step pathway, PPO, robots, RLHF, DPO, GRPO and RL for vision
-- 🏋️ **[Training](https://divine-benevolence.github.io/training/)** (40) — one GPU to ten thousand: the loop, every parallelism, LLM post-training, QAT, QAD and FP4
-- 🧠 **[Language Modelling](https://divine-benevolence.github.io/language-modelling/)** (43) — transformers end to end: attention, training, quantization, serving
-- 🔢 **[Quantization](https://divine-benevolence.github.io/quantization/)** (56) — the affine map to the accelerator: PTQ, QAT, GPTQ, AWQ, FP4, GGUF and kernels
 - 🪶 **[Model Optimization](https://divine-benevolence.github.io/model-optimization/)** (26) — ninety-nine ways to make a network smaller, faster and cheaper
+- 🔢 **[Quantization](https://divine-benevolence.github.io/quantization/)** (56) — the affine map to the accelerator: PTQ, QAT, GPTQ, AWQ, FP4, GGUF and kernels
+- 🏋️ **[Training](https://divine-benevolence.github.io/training/)** (40) — one GPU to ten thousand: the loop, every parallelism, LLM post-training, QAT, QAD and FP4
+- 🕹️ **[Reinforcement Learning](https://divine-benevolence.github.io/reinforcement-learning/)** (49 chapters) — RL from zero for people who train models: a scroll-through big picture, a 21-step pathway, PPO, robots, RLHF, DPO, GRPO and RL for vision
+- 🧠 **[Language Modelling](https://divine-benevolence.github.io/language-modelling/)** (43) — transformers end to end: attention, training, quantization, serving
 - 🎯 **[Object Detection](https://divine-benevolence.github.io/object-detection/)** (62) — IoU to YOLO26: assignment, losses, DETRs, open-vocabulary, edge deployment
 - 🧵 **[Vectorization](https://divine-benevolence.github.io/vectorization/)** (32) — one lane to ten thousand: SIMD, batching, vmap, GPUs and matrix engines
 - 💎 **[Chips](https://divine-benevolence.github.io/chips/)** (46) — from sand to supercomputers: the silicon behind every optimization decision
 - ⚙️ **[Hardware Engineering](https://divine-benevolence.github.io/hardware/)** (48) — chip design for ML engineers, from a single switch: an 18-step pathway, then RTL, SRAM, bit-exactness and CoWoS
+- 🧶 **[JAX Essentials](https://divine-benevolence.github.io/jax-essentials/)** (20) — new: arrays, tracing, jit, grad and vmap, then XLA, sharding and Pallas
+- 🛗 **[Export](https://divine-benevolence.github.io/export/)** (20) — new: from Python down to machine code, through torch.export, MLIR, ONNX, TensorRT, ExecuTorch, Core AI and LiteRT
+- 📦 **[Hugging Face](https://divine-benevolence.github.io/huggingface/)** (20) — new: open a model of one megabyte, then teach, shrink and serve it. Every example was run
+- 📷 **[Computational Photography](https://divine-benevolence.github.io/computational-photography/)** (20) — new: how a phone makes a photo from a handful of photons. One rendered still life, so every algorithm gets a true score
+- 🛡️ **[Security](https://divine-benevolence.github.io/security/)** (22) — new: cybersecurity from the ground up for people who build with models, from passkeys to prompt injection
 
 ## The Knowledge Base
 
