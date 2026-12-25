@@ -4,7 +4,7 @@ AI Research Scientist · Model Optimization & Inference Engineering · Singapore
 
 <sub>Karamjot Singh · GitHub: **divine-benevolence** (previously karam-nus)</sub>
 
-Some of my work knowledge is available at **[divine-benevolence.github.io](https://divine-benevolence.github.io/)** — 23 chaptered guides and more than 700 chapters on the models, hardware and engineering behind modern AI, plus the apps and tools that go with them.
+Some of my work knowledge is available at **[divine-benevolence.github.io](https://divine-benevolence.github.io/)** — 28 chaptered guides and more than 800 chapters on the models, hardware and engineering behind modern AI, plus the apps and tools that go with them.
 
 ![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-111111?style=flat-square&logo=pytorch&logoColor=white)
@@ -33,6 +33,11 @@ Some of my work knowledge is available at **[divine-benevolence.github.io](https
 
 ## Start Here
 
+- 📷 **[Computational Photography](https://divine-benevolence.github.io/computational-photography/)** (20) — new: how a phone makes a photo from a handful of photons. One rendered still life, so every algorithm gets a true score
+- 📦 **[Hugging Face](https://divine-benevolence.github.io/huggingface/)** (20) — new: open a model of one megabyte, then teach, shrink and serve it. Every example was run
+- 🛡️ **[Security](https://divine-benevolence.github.io/security/)** (22) — new: cybersecurity from the ground up for people who build with models, from passkeys to prompt injection
+- 🛗 **[Export](https://divine-benevolence.github.io/export/)** (20) — new: from Python down to machine code, through torch.export, MLIR, ONNX, TensorRT, ExecuTorch, Core AI and LiteRT
+- 🧶 **[JAX Essentials](https://divine-benevolence.github.io/jax-essentials/)** (20) — new: arrays, tracing, jit, grad and vmap, then XLA, sharding and Pallas
 - 🗺️ **[Pathways](https://divine-benevolence.github.io/#pathways)** — new: nine learning routes through every guide, seen from above as a star, tilted into 3D, or ridden as a metro map. Pick a goal, follow the line
 - 🕹️ **[Reinforcement Learning](https://divine-benevolence.github.io/reinforcement-learning/)** (49 chapters) — RL from zero for people who train models: a scroll-through big picture, a 21-step pathway, PPO, robots, RLHF, DPO, GRPO and RL for vision
 - 🏋️ **[Training](https://divine-benevolence.github.io/training/)** (40) — one GPU to ten thousand: the loop, every parallelism, LLM post-training, QAT, QAD and FP4
@@ -52,6 +57,8 @@ Some of my work knowledge is available at **[divine-benevolence.github.io](https
 - 🕹️ **[Reinforcement Learning](https://divine-benevolence.github.io/reinforcement-learning/)** — learning from rewards, from a gridworld to robots and LLM post-training, plus the RL that works with CNNs
 - 🦙 **[Models](https://divine-benevolence.github.io/models/)** — architecture deep-dives across generations: Qwen, Llama, Gemma, ViT and more
 - 🔥 **[PyTorch Essentials](https://divine-benevolence.github.io/pytorch-essentials/)** — tensors to multi-GPU; code-first, minimal prose
+- 🧶 **[JAX Essentials](https://divine-benevolence.github.io/jax-essentials/)** — one pure function to thousands of chips, on the same small net as PyTorch Essentials
+- 📦 **[Hugging Face](https://divine-benevolence.github.io/huggingface/)** — the Hub, safetensors, tokenizers, templates, LoRA, TRL, serving and Spaces, on a model you can check by hand
 - 📈 **[Machine Learning](https://divine-benevolence.github.io/machine-learning/)** — statistical learning, ISLP-style: regression to trees, SVMs and deep nets
 - 📐 **[Mathematics](https://divine-benevolence.github.io/math/)** — Kreyszig in one-page chapters, plus the math behind modern AI
 - 🧪 **[Evals](https://divine-benevolence.github.io/evals/)** (65) — 61 evals for LLMs, agents and swarms, each with how it is run and scored and who leads it now, plus a periodic table
@@ -61,6 +68,7 @@ Some of my work knowledge is available at **[divine-benevolence.github.io](https
 - 🔢 **[Quantization](https://divine-benevolence.github.io/quantization/)** — PTQ, QAT, GPTQ, AWQ, SmoothQuant, rotations, GGUF, and how a quantized matmul runs
 - 🪶 **[Model Optimization](https://divine-benevolence.github.io/model-optimization/)** — the table of 99 techniques, from number formats to NPUs
 - 🚀 **[Inference](https://divine-benevolence.github.io/inference/)** — quantized model to production: engines, runtimes, compilers, serving
+- 🛗 **[Export](https://divine-benevolence.github.io/export/)** — model lowering, floor by floor, and the proof that the result is still right
 
 ### Hardware & Systems
 - 💎 **[Chips](https://divine-benevolence.github.io/chips/)** — transistors to TPUs, memory walls to the foundry
@@ -71,19 +79,18 @@ Some of my work knowledge is available at **[divine-benevolence.github.io](https
 ### Vision
 - 👁️ **[Vision](https://divine-benevolence.github.io/vision/)** — pixels to predictions: tasks, architectures, optimization, deployment
 - 🎯 **[Object Detection](https://divine-benevolence.github.io/object-detection/)** — every detector family and every YOLO, with hands-on labs
+- 📷 **[Computational Photography](https://divine-benevolence.github.io/computational-photography/)** — sensors, bursts, night, HDR, zoom, portrait blur, networks on eight bits, and what is still real
 
 ### Software & Agents
 - 🏗️ **[Software Engineering](https://divine-benevolence.github.io/software/)** — scripts to production: engineering practice for ML practitioners
 - 🧩 **[Design Patterns](https://divine-benevolence.github.io/design-patterns/)** — GoF to agentic AI, for Python, ML and production systems
 - 🐍 **[Programming](https://divine-benevolence.github.io/programming/)** — bytecode to dynamic programming: Python internals, metaprogramming, algorithms
 - 📋 **[Code](https://divine-benevolence.github.io/code/)** — the interview guide: coding patterns, system design, ML coding and the big-tech loops, every pattern as a live trace
+- 🛡️ **[Security](https://divine-benevolence.github.io/security/)** — threat models, cryptography, passkeys, supply chain, model files, prompt injection, and the bad day
 - 🤖 **[Agents](https://divine-benevolence.github.io/agents/)** — zero to agent developer: tools, memory, planning, multi-agent systems
 
 ### Being written
-- 🤗 **[huggingface](https://github.com/divine-benevolence/huggingface)** — the Hub, Transformers, Datasets and the HF toolchain
-- ⚛️ **[jax-essentials](https://github.com/divine-benevolence/jax-essentials)** — JAX, XLA and functional numerical computing
 - 🔌 **[networking](https://github.com/divine-benevolence/networking)** — static IPs, multi-GPU fabrics, a DGX Spark QSFP link
-- 📦 **[export](https://github.com/divine-benevolence/export)** — model lowering 101, just started
 - ➗ **[arithmetics](https://github.com/divine-benevolence/arithmetics)** — arithmetics 101, just started
 - 🍎 **[apple](https://github.com/divine-benevolence/apple)** — just started
 - 📚 **[books](https://github.com/divine-benevolence/books)** — just started
