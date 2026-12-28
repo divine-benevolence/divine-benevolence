@@ -98,15 +98,21 @@ Some of my work knowledge is available at **[divine-benevolence.github.io](https
 ## Apps
 
 - 🌅 **[Daybreak](https://github.com/divine-benevolence/daybreak)** — new: your Claude usage in the Mac menu bar, and a ping the moment the limit resets. Free and open source
-- 👋 **[Ni Hao](https://divine-benevolence.github.io/nihao/)** — new: Mandarin, Korean, Japanese, Dutch, German and Punjabi for travellers who know none of them: the writing, the sounds, the phrases, the signs and a test, all offline ([source](https://github.com/divine-benevolence/divine-benevolence.github.io/tree/main/nihao))
+- 🔆 **[Halflight](https://github.com/divine-benevolence/halflight)** — new: brightness for every display, built in or external, from the Mac menu bar or the Windows tray, by hand or following the sun and clouds over your city. Free and open source
+- 👋 **[Ni Hao](https://divine-benevolence.github.io/nihao/)** — new: Mandarin, Cantonese, Korean, Japanese, Vietnamese, Spanish, Dutch, German and Punjabi for travellers who know none of them: the writing, the sounds, the phrases, the signs and a test, all offline ([source](https://github.com/divine-benevolence/divine-benevolence.github.io/tree/main/nihao))
 - 🕰️ **[AI Timeline](https://divine-benevolence.github.io/timeline/)** — every thread that led here: 370 moments across nine dimensions, from Bayes to agent swarms, in five ways to read ([source](https://github.com/divine-benevolence/timeline))
 - 💪 **[Mojo](https://divine-benevolence.github.io/fitness/)** — follow-along 10 and 20 minute workouts led by a live 3D coach, plus vegetarian nutrition, breathing and sleep ([source](https://github.com/divine-benevolence/fitness))
+- 🌙 **[No Sleep](https://divine-benevolence.github.io/nosleep/)** — keeps a screen or laptop awake behind one of twelve slow patterns, from drifting dots to a snowy evening, in dark and light: burn-in protection for OLED and LCD, bookmarkable ([source](https://github.com/divine-benevolence/divine-benevolence.github.io/tree/main/nosleep))
 - 📉 **Stock Notes** — a local, personal stock tracker: your watchlist, your notes, your layout (coming soon)
 
 ## Blogs
 
+- 🪂 **[Superpowers: How To](https://divine-benevolence.github.io/blog/superpowers-how-to/)** — a safety card for nineteen things AI models have learned to do, from reading postcodes to Skydive: what goes in, what comes out, and the tensor shapes in between
+- 🛂 **[Python Said Yes](https://divine-benevolence.github.io/blog/rust-for-python-devs/)** — Rust for Python developers: twelve small programs that Python runs and gets wrong, and Rust refuses to build
+- ± **[Hutchinson’s Method, Visualized](https://divine-benevolence.github.io/blog/hutchinson-visualized/)** — random signs in, the trace of a matrix you never see out: the algorithm, why it works, HAWQ-V2 up close, and sixteen places where it is the engine
 - ⊗ **[Einsum, Visualized](https://divine-benevolence.github.io/blog/einsum-visualized/)** — one string for a dot product, a 1×1 convolution or a whole attention layer: einsum in 3D, from Einstein’s 1916 shorthand to the GEMM it becomes under the hood
 - ∑ **[Equations That Changed the World](https://divine-benevolence.github.io/blog/equations-that-changed-the-world/)** — seventeen lines of maths, from Pythagoras to chaos theory: what each one says, and what it set in motion
+- 🌼 **[The Battle of Chamkaur](https://divine-benevolence.github.io/blog/battle-of-chamkaur/)** — forty Sikhs in a mud house against an army of a million that had come for the Guru: the day hour by hour, and a card for every warrior whose name we have
 - 💥 **[The Road to Doomsday](https://divine-benevolence.github.io/blog/road-to-doomsday/)** — every Marvel film from Iron Man to Avengers: Doomsday, in order, retold as one long comic book
 - ⚡ **[Harry Potter, Year by Year](https://divine-benevolence.github.io/blog/harry-potter-year-by-year/)** — all eight films as front pages of the Daily Prophet, before HBO starts again on Christmas Day
 
